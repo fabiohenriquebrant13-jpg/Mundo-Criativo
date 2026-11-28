@@ -1,6 +1,6 @@
 # Contexto da Mundo Criativo
 
-## Estado verificado em 07/11/2026
+## Estado verificado em 28/11/2026
 
 - Repositório: `fabiohenriquebrant13-jpg/Mundo-Criativo`, branch remota `main`.
 - A versão recente fornecida pelo usuário está em `Mundo_Criativo_Versao_Celular_Corrigida.zip`.
@@ -20,9 +20,13 @@
 
 ## Marca e informações comerciais
 
-O manual `Manual_de_Marca_Mundo_Criativo.pdf` é a referência visual. Preserve a
-revisão aprovada descrita no README: cabeçalho preto, texto branco, WhatsApp verde,
-fachada integral sem zoom, cartões e melhorias móveis. As referências externas
+O manual `Manual_de_Marca_Mundo_Criativo.pdf` é a referência visual. Desde 28/11/2026
+o pacote usa o rebranding descrito no fim do README (hero "Ative sua criatividade.",
+diferenciais, cabeçalho preto com globo e linha arco-íris). O responsável pediu para
+manter como na versão anterior: faixa rolante e cartões de categorias, "Mundo Criativo
+em Santa Luzia", "Planeje sua visita", faixa do Google, Avaliações (com barra de rolagem
+visível) e Dúvidas. Até 768 px, o WhatsApp flutuante fica no fim da página.
+O mesmo visual existe como protótipo no Floot (projeto "Mundo Criativo — Site Institucional"). As referências externas
 servem para o objetivo autorizado, não para substituir a identidade da loja.
 
 Paleta: #1F1F1F, #FFFFFF, #FF5C5C, #FFAF40, #FFE14C, #66D37E, #40B3FF e #A56DFF.
