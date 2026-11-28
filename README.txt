@@ -58,3 +58,22 @@ Avaliações reais adicionadas — consulta em 07/11/2026:
 - Lucilene Martins: 5 estrelas; comentário transcrito do Google Maps.
 - Perfil conferido pelo endereço e telefone da loja. O Google exibia 4,9/5 e 18 avaliações na consulta; as notas públicas podem mudar.
 - O site tem cinco comentários selecionados, não uma sincronização automática com o Google. As novas avaliações não exibem data exata porque o Google mostrou somente uma data relativa.
+
+
+REBRANDING — Manual de Marca 2026 — 28/11/2026
+Visual refeito a partir do Manual de Marca (mesmo protótipo aprovado no Floot).
+Novo:
+- Cabeçalho preto com emblema do globo (assets/mc-globo.webp), nome em Clicker Script com arco-íris e linha arco-íris.
+- Hero "Ative sua criatividade." com foto da fachada em moldura arco-íris e selo amarelo.
+- Seção de diferenciais: Criatividade acessível, Praticidade, Atendimento humano e "Tá aqui, é hoje".
+- Seção "Nos acompanhe" escura e centralizada; rodapé com logo e assinatura "Qualquer coisa, tô aqui! 💛".
+Mantido como na versão aprovada (a pedido do responsável):
+- Faixa rolante de categorias e cartões de categorias (fundo bege, etiqueta, seta, ícone em círculo).
+- Seções "Mundo Criativo em Santa Luzia", "Planeje sua visita", faixa amarela do Google, Avaliações e Dúvidas.
+- Carrossel de avaliações agora com barra de rolagem visível.
+- Até 768 px, o botão do WhatsApp fica no fim da página (não cobre textos nem botões).
+Removidos do layout: faixa "Onde cada visita é uma explosão de cores e alegria" com foto (a frase virou o selo do hero) e o bloco de formas de pagamento da seção de vantagens (as formas de pagamento seguem nas Dúvidas).
+Arquivos: assets/mundo-identidade.css (fontes locais + tokens), assets/base.css (layout), assets/app.js (menu, Esc, animação de entrada).
+Produção: assets/site.min.css (= mundo-identidade.css + base.css) e assets/app.min.js — atualizar ao editar as fontes.
+Testes locais em 375, 768 e 1440 px: sem rolagem horizontal, sem imagens quebradas, sem erros no console; menu móvel com aria-expanded, Esc e fechamento ao navegar; Dúvidas abrem e fecham.
+Não foi feita publicação no servidor do site oficial.
