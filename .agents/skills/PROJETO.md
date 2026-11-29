@@ -61,3 +61,9 @@ metadados e links locais; isso não é uma auditoria do site nem autoriza redese
 
 Use notas apenas em avaliações solicitadas, com medição ou rubrica, cenário e
 cobertura. Não invente pontuações nem declare conformidade WCAG com teste automático.
+
+
+## Campanha de Natal (dez/2026)
+O pacote está com o modo "Natal em família" ligado (README, seção CAMPANHA DE NATAL).
+Para gerar ou desligar, use `ferramentas/site/build_html.py` (`NATAL = True/False`), fora do pacote público.
+Fotos de Natal em `assets/natal/` são ilustrativas (IA) e o site avisa isso.

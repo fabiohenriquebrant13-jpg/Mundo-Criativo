@@ -77,3 +77,22 @@ Arquivos: assets/mundo-identidade.css (fontes locais + tokens), assets/base.css 
 Produção: assets/site.min.css (= mundo-identidade.css + base.css) e assets/app.min.js — atualizar ao editar as fontes.
 Testes locais em 375, 768 e 1440 px: sem rolagem horizontal, sem imagens quebradas, sem erros no console; menu móvel com aria-expanded, Esc e fechamento ao navegar; Dúvidas abrem e fecham.
 Não foi feita publicação no servidor do site oficial.
+
+
+CAMPANHA DE NATAL — "Natal em família" — 29/11/2026
+Liga/desliga: em build_html.py (fora do pacote) a constante NATAL; no pacote, o modo Natal
+corresponde a: topo .n-hero no lugar do hero normal, blocos .n-natal depois da faixa rolante,
+link "Natal 🎄" no menu e assets/natal.min.css no <head>. Para voltar ao site normal em janeiro,
+restaure o index.html do commit anterior à campanha (ou gere com NATAL = False).
+Blocos: topo com família, neve e pisca-pisca + contagem regressiva (app.js); coleção (Árvores,
+Pisca-pisca, Para Ela, Para Ele, Para as Crianças); árvores; pisca-pisca; presentes por pessoa;
+amigo secreto (até R$ 20/30/50/100); mensagem final com aviso de horários de fim de ano.
+Fotos em assets/natal/*.webp: geradas por IA, meramente ilustrativas (aviso no rodapé da campanha).
+Fonte extra: Fraunces (OFL), local em assets/fonts/.
+Polimento com as skills de design (29/11/2026):
+- Emil Kowalski: botões e cartões afundam ao clicar (scale .97), efeitos de passar o mouse só em telas com ponteiro, curva ease-out forte, durações curtas.
+- Impeccable: sem etiquetas acima dos títulos nas seções de Natal, check desenhado em SVG, sem vidro decorativo, seleção de texto nas cores da marca, etiquetas dos cartões de categoria com no mínimo 10 px.
+- Taste: uma única entrada animada no topo (no lugar de cada bloco surgir ao rolar), fotos de Natal em 480/768/1024 px com srcset. copy-lint: 0 FAIL.
+Mantidos por decisão de marca: brilho das lâmpadas do pisca-pisca, itálico serifado nos títulos de Natal, sombras deslocadas e etiquetas das seções aprovadas, 4 famílias de fonte durante a campanha.
+No celular, a foto da família aparece inteira no topo e o texto fica abaixo.
+Removida do rodapé e da mensagem final a frase "Qualquer coisa, tô aqui!" (pedido do responsável).
