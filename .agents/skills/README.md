@@ -27,3 +27,17 @@ não são conteúdo do site e não fazem alterações só por estarem no reposit
 Também estão disponíveis [seo-audit](seo-audit/SKILL.md) e
 [seo-audit-full](seo-audit-full/SKILL.md), com scripts, templates e licenças.
 Consulte [SEO.md](SEO.md) para instalação, exemplos, origem e limitações.
+
+## Skills de design externas
+
+Copiadas sem alteração dos repositórios oficiais em 29/11/2026, com as licenças originais.
+
+| Skill | Origem | Uso |
+|---|---|---|
+| `design-taste-frontend` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) @ 952435f (v2.5.1, MIT) | Páginas com visual profissional, sem cara de template |
+| `impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) @ 89dd7ea (v4.12.0, Apache-2.0) | Criar, criticar, auditar e polir interfaces (`/impeccable audit`, `polish`, `critique`…) |
+| `emil-design-eng` | [emilkowalski/skills](https://github.com/emilkowalski/skills) @ 64eb3de (MIT) | Animações, estados de clique/hover e detalhes de interação |
+
+Elas não substituem o manual da marca: use-as dentro das regras de [PROJETO.md](PROJETO.md).
+Os scripts da Taste e da Impeccable precisam de Node e de um navegador. Para atualizar,
+copie de novo a pasta da skill a partir do repositório de origem.

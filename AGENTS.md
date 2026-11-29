@@ -17,6 +17,12 @@ visual aprovado no README. Não restaure versões anteriores sem solicitação.
 - [seo-audit](.agents/skills/seo-audit/SKILL.md): auditoria SEO básica de uma página.
 - [seo-audit-full](.agents/skills/seo-audit-full/SKILL.md): auditoria avançada, com PageSpeed quando configurado.
 
+- [design-taste-frontend](.agents/skills/design-taste-frontend/SKILL.md): Taste Skill, visual profissional sem cara de template.
+- [impeccable](.agents/skills/impeccable/SKILL.md): criar, criticar, auditar e polir interfaces.
+- [emil-design-eng](.agents/skills/emil-design-eng/SKILL.md): animações e detalhes de interação (Emil Kowalski).
+
+As três skills de design externas seguem o manual e o PROJETO.md; não mudam o visual aprovado sem pedido.
+
 Leia [.agents/skills/SEO.md](.agents/skills/SEO.md) para instalar ferramentas e usar os scripts sem misturá-los com o pacote público.
 
 Instalar estas skills não autoriza alterar o visual, corrigir o site, extrair
